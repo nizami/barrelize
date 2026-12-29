@@ -39,18 +39,18 @@
     "prepublish": "npm run build"
   },
   "devDependencies": {
-    "@babel/parser": "^8.0.8",
-    "@microsoft/api-extractor": "^7.59.4",
-    "@types/node": "^26.6.5",
-    "cac": "^7.1.0",
-    "chokidar": "^6.0.0",
-    "glob": "^13.0.6",
+    "@babel/parser": "^8.1.9",
+    "@microsoft/api-extractor": "^7.61.2",
+    "@types/node": "^26.6.12",
+    "cac": "^7.1.1",
+    "chokidar": "^6.0.1",
+    "glob": "^15.0.18",
     "json5": "^2.2.3",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "unplugin-dts": "^1.1.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
     "zod": "^4.6.7"
   },
   "allowScripts": {
